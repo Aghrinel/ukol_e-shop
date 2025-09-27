@@ -49,7 +49,7 @@ a:hover {
   aspect-ratio: 3/1;
   margin-bottom: 30px;
   position: relative;
-  background-image: url("/image/hero_image.jpg");
+  background-image: url("image/hero_image.jpg");
   background-size: cover;
   background-position: 0 37%;
   background-repeat: no-repeat;
@@ -126,7 +126,7 @@ a:hover {
 }
 
 .offer-ntb {
-  background-image: url("/image/ntb_nabidka.jpg");
+  background-image: url("image/ntb_nabidka.jpg");
 }
 
 .offer-phones {
